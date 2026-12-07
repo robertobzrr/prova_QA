@@ -1,0 +1,13 @@
+{
+  "name": "prova_02_cypress",
+  "version": "1.0.0",
+  "description": "Prova 02 - Automação de testes com Cypress no SauceDemo",
+  "license": "ISC",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^16.2.0"
+  }
+}
